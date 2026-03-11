@@ -1,1 +1,4 @@
 Hello, this is my first Git file.
+This line was added in feature1 branch
+Login feature added
+
